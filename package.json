@@ -1,0 +1,21 @@
+{
+  "name": "ai-novel-writer",
+  "version": "1.0.0",
+  "description": "专业级AI小说写作Agent - 流式输出、动态工作流、全流程可视化",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"pnpm:dev:server\" \"pnpm:dev:web\"",
+    "dev:server": "cd packages/server && pnpm dev",
+    "dev:web": "cd packages/web && pnpm dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "eslint . --ext ts,tsx",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "eslint": "^8.50.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.2.0"
+  }
+}
